@@ -1,0 +1,4 @@
+[
+{"id":1818299,"game":"cs2","model":"winrate-v1","league":"CCT Europe","tier":"c","format":"BO3","teamA":{"id":134320,"name":"aimclub"},"teamB":{"id":138899,"name":"maybe"},"scheduledAt":"2026-12-01T15:00:00.000Z","predictedAt":"2026-12-01T14:44:18.936Z","probA":36,"favorite":"B","confidence":"media","sample":{"a":5,"b":10},"rank":{"a":1454,"b":1506,"pick":"B"},"status":"pending"},
+{"id":1832120,"game":"cs2","model":"winrate-v1","league":"CCT Europe","tier":"c","format":"BO3","teamA":{"id":139200,"name":"Nice Try"},"teamB":{"id":135981,"name":"Donstu Esports"},"scheduledAt":"2026-12-01T18:00:00.000Z","predictedAt":"2026-12-01T14:44:18.936Z","probA":35,"favorite":"B","confidence":"baja","sample":{"a":5,"b":3},"rank":{"a":1485,"b":1545,"pick":"B"},"status":"pending"}
+]
