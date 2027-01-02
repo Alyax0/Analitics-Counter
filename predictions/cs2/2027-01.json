@@ -1,0 +1,3 @@
+[
+{"id":1900161,"game":"cs2","model":"winrate-v1","league":"Asian Champions League","tier":"d","format":"BO3","teamA":{"id":134264,"name":"Chinggis Warriors"},"teamB":{"id":139702,"name":"Avengers"},"scheduledAt":"2027-01-02T05:00:00.000Z","predictedAt":"2027-01-02T01:27:00.479Z","probA":33,"favorite":"B","confidence":"media","sample":{"a":7,"b":7},"rank":{"a":1462,"b":1543,"pick":"B"},"status":"pending"}
+]
